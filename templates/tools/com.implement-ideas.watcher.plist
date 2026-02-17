@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.implement-ideas.watcher</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>{{PYTHON_PATH}}</string>
+        <string>{{PROJECT_DIR}}/tools/implement_ideas_watcher.py</string>
+    </array>
+
+    <key>StartInterval</key>
+    <integer>900</integer>
+
+    <key>WorkingDirectory</key>
+    <string>{{PROJECT_DIR}}</string>
+
+    <key>StandardOutPath</key>
+    <string>{{LOG_DIR}}/implement-watcher.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>{{LOG_DIR}}/implement-watcher.error.log</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/opt/homebrew/bin</string>
+        <key>HOME</key>
+        <string>{{HOME_DIR}}</string>
+        <key>TODOIST_API_TOKEN</key>
+        <string>{{TODOIST_API_TOKEN}}</string>
+    </dict>
+</dict>
+</plist>
