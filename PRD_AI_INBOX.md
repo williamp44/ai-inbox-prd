@@ -20,7 +20,7 @@ prerequisites:
     - "Git"
     - "launchd (macOS) or systemd/cron (Linux/Windows - community contribution)"
   services:
-    - "Todoist account (free tier OK)"
+    - "Todoist account (Pro recommended for best experience)"
     - "Todoist MCP server (OAuth via Claude Code)"
   optional:
     - "Memory database (for cross-session context)"

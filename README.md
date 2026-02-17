@@ -8,7 +8,7 @@ An AI-powered idea processing pipeline distributed as a PRD (Product Requirement
 
 - [Claude Code CLI](https://docs.anthropic.com/en/docs/claude-code) (authenticated)
 - Python 3.8+
-- Todoist account (free tier OK)
+- Todoist account (Pro recommended for best experience)
 - Todoist MCP server (OAuth via Claude Code)
 - macOS (launchd scheduling) — Linux/Windows community contributions welcome
 
